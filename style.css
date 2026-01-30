@@ -1,0 +1,47 @@
+
+.background{
+    background: rgb(216, 211, 211);
+    height: 90%;
+    width: 80%;
+    	padding: 120px 50px 100px;
+ margin-top: 50px;
+ margin-left: 65px;
+
+    }
+      
+.item1{
+    background-color: white;
+    height: 70%;
+    width: 90%;
+    border-radius: 5%;
+ padding: 30px;
+}
+
+.container{
+   height:
+}
+
+.cont{
+
+   display: grid;
+    grid-template-columns: repeat(3,1fr);
+ grid-template-rows: repeat(3,1fr);
+ 
+
+}
+
+
+.itema{
+
+}
+.itemb{
+
+  text-align: end;  
+}
+
+
+
+ 
+   display: grid;
+    grid-template-columns: repeat(1,1fr);
+ grid-template-rows: repeat(1,1fr);
